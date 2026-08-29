@@ -1,0 +1,19 @@
+# Keil / µVision generated files
+Listings/
+Objects/
+DebugConfig/
+*.uvoptx
+*.uvguix.user
+
+# Build output
+*.axf
+*.hex
+*.bin
+*.map
+*.lst
+
+# Temporary files
+*.bak
+*.tmp
+.DS_Store
+Thumbs.db
